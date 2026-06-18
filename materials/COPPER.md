@@ -1,9 +1,1 @@
-# Copper
-
-## Extraction Process
-
-## Uses
-
-## Alloys
-
-## Compounds
+this page is currently a stub, you can help by expanding it at https://github.com/bowenleng/Tekora-docs/tree/main/materials/COPPER.md
