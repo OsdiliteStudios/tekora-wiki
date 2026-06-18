@@ -1,0 +1,1 @@
+esta pagina no esta finalizada, puede ayudar expandiendola en https://github.com/bowenleng/Tekora-docs/tree/main/es/materials/MERCURY.md
