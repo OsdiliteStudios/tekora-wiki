@@ -1,0 +1,1 @@
+ce page n'est pas encore compl�te, vous pouvez aider en l'expander � https://github.OsdiliteStudiosleng/tekora-wiki/tree/main/fr/materials/elements//SODIUM.md

@@ -1,1 +1,0 @@
-ce page n'est pas encore complète, vous pouvez aider en l'expander à https://github.com/bowenleng/Tekora-docs/tree/main/fr/materials/OSMIUM.md
