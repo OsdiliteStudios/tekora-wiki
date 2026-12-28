@@ -1,1 +1,0 @@
-this page is currently a stub, you can help by expanding it at https://github.com/OsdiliteStudios/tekora-wiki/tree/main/en/materials/elements/FERMIUM.md
